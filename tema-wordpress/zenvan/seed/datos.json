@@ -1,0 +1,1416 @@
+{
+ "categorias": [
+  {
+   "slug": "excavadoras",
+   "nombre": "Excavadoras",
+   "orden": 1
+  },
+  {
+   "slug": "miniexcavadoras",
+   "nombre": "Miniexcavadoras",
+   "orden": 2
+  },
+  {
+   "slug": "retroexcavadoras",
+   "nombre": "Retroexcavadoras",
+   "orden": 3
+  },
+  {
+   "slug": "cargadores",
+   "nombre": "Cargadores",
+   "orden": 4
+  },
+  {
+   "slug": "montacargas",
+   "nombre": "Montacargas",
+   "orden": 5
+  },
+  {
+   "slug": "camiones",
+   "nombre": "Camiones de volteo",
+   "orden": 6
+  },
+  {
+   "slug": "motoniveladoras",
+   "nombre": "Motoniveladoras",
+   "orden": 7
+  },
+  {
+   "slug": "rodillos",
+   "nombre": "Rodillos",
+   "orden": 8
+  },
+  {
+   "slug": "generadores",
+   "nombre": "Generadores",
+   "orden": 9
+  },
+  {
+   "slug": "compresores",
+   "nombre": "Compresores",
+   "orden": 10
+  },
+  {
+   "slug": "bombas",
+   "nombre": "Bombas de agua",
+   "orden": 11
+  },
+  {
+   "slug": "apisonadoras",
+   "nombre": "Apisonadoras",
+   "orden": 12
+  }
+ ],
+ "equipos": [
+  {
+   "id": "excavadora-zenvan-ze230c-lc9",
+   "name": "Excavadora ZE230C LC-9",
+   "brand": "zenvan",
+   "cat": "excavadoras",
+   "desc": "Excavadora hidráulica de orugas de 23 toneladas para movimiento de tierras, excavación de zanjas, cimentaciones y carga de material en obra civil exigente. Disponible en venta y en renta.",
+   "datos": [
+    "Motor Cummins",
+    "133 kW",
+    "22 600 kg"
+   ],
+   "specs": [
+    [
+     "Motor",
+     "Cummins"
+    ],
+    [
+     "Potencia",
+     "133 kW"
+    ],
+    [
+     "Peso operativo",
+     "22 600 kg"
+    ],
+    [
+     "Bomba principal",
+     "Kawasaki"
+    ],
+    [
+     "Profundidad máx. de excavación",
+     "6515 mm"
+    ],
+    [
+     "Capacidad del cucharón",
+     "1,20 m³ (HD)"
+    ]
+   ],
+   "features": [
+    "Disponible en venta y en renta",
+    "Bomba hidráulica Kawasaki",
+    "Cucharón de uso pesado (HD)"
+   ],
+   "rent": true,
+   "warranty": true,
+   "note": null,
+   "card": "productos/excavadora-zenvan-ze230c-lc9.webp",
+   "gallery": [
+    "galeria/excavadora-zenvan-ze230c-lc9-1.webp",
+    "galeria/excavadora-zenvan-ze230c-lc9-2.webp"
+   ],
+   "pdf": null,
+   "destacado": true,
+   "orden": 10
+  },
+  {
+   "id": "excavadora-zenvan-ze360c-lc9",
+   "name": "Excavadora ZE360C LC-9",
+   "brand": "zenvan",
+   "cat": "excavadoras",
+   "desc": "Excavadora hidráulica de orugas de gran tamaño para movimiento de tierras a gran escala y proyectos de alto rendimiento.",
+   "datos": [
+    "Gran tamaño",
+    "Orugas",
+    "Uso intensivo"
+   ],
+   "specs": [
+    [
+     "Tipo",
+     "Excavadora hidráulica de orugas"
+    ],
+    [
+     "Serie",
+     "LC-9"
+    ]
+   ],
+   "features": [],
+   "rent": false,
+   "warranty": true,
+   "note": "Imágenes de referencia del modelo; pueden variar según la configuración.",
+   "card": "productos/excavadora-zenvan-ze360c-lc9.webp",
+   "gallery": [
+    "galeria/excavadora-zenvan-ze360c-lc9-1.webp",
+    "galeria/excavadora-zenvan-ze360c-lc9-2.webp",
+    "galeria/excavadora-zenvan-ze360c-lc9-3.webp",
+    "galeria/excavadora-zenvan-ze360c-lc9-4.webp",
+    "galeria/excavadora-zenvan-ze360c-lc9-5.webp"
+   ],
+   "pdf": null,
+   "destacado": false,
+   "orden": 20
+  },
+  {
+   "id": "excavadora-orugas-zenvan-15t",
+   "name": "Excavadora de orugas 15 t",
+   "brand": "zenvan",
+   "cat": "excavadoras",
+   "desc": "Excavadora hidráulica de orugas de 15 toneladas, versátil para zanjas, cimentaciones, carga y mantenimiento en obra.",
+   "datos": [
+    "Motor Cummins",
+    "86 kW",
+    "14 600 kg"
+   ],
+   "specs": [
+    [
+     "Modelo de referencia",
+     "ZE155DA"
+    ],
+    [
+     "Motor",
+     "Cummins"
+    ],
+    [
+     "Potencia",
+     "86 kW"
+    ],
+    [
+     "Peso operativo",
+     "14 600 kg"
+    ],
+    [
+     "Bomba principal",
+     "Kawasaki"
+    ],
+    [
+     "Profundidad máx. de excavación",
+     "5500 mm"
+    ],
+    [
+     "Capacidad del cucharón",
+     "0,65 m³ (HD)"
+    ]
+   ],
+   "features": [],
+   "rent": false,
+   "warranty": true,
+   "note": null,
+   "card": "productos/excavadora-orugas-zenvan-15t.webp",
+   "gallery": [
+    "galeria/excavadora-orugas-zenvan-15t-1.webp"
+   ],
+   "pdf": null,
+   "destacado": false,
+   "orden": 30
+  },
+  {
+   "id": "excavadora-ruedas-zenvan",
+   "name": "Excavadora de ruedas ZE150WD-1",
+   "brand": "zenvan",
+   "cat": "excavadoras",
+   "desc": "Excavadora sobre ruedas que combina fuerza de excavación con movilidad: ideal para trabajo urbano y para moverse entre frentes de obra sin transporte adicional.",
+   "datos": [
+    "Motor Yuchai",
+    "160 HP",
+    "14 500 kg"
+   ],
+   "specs": [
+    [
+     "Modelo",
+     "ZE150WD-1"
+    ],
+    [
+     "Motor",
+     "Yuchai A05"
+    ],
+    [
+     "Potencia nominal",
+     "118 kW (160 HP)"
+    ],
+    [
+     "Peso de operación",
+     "14 500 kg"
+    ],
+    [
+     "Norma de emisiones",
+     "EPA Tier 3"
+    ]
+   ],
+   "features": [],
+   "rent": false,
+   "warranty": true,
+   "note": null,
+   "card": "productos/excavadora-ruedas-zenvan.webp",
+   "gallery": [
+    "galeria/excavadora-ruedas-zenvan-1.webp"
+   ],
+   "pdf": null,
+   "destacado": false,
+   "orden": 40
+  },
+  {
+   "id": "miniexcavadora-zenvan-e518",
+   "name": "Miniexcavadora E518",
+   "brand": "zenvan",
+   "cat": "miniexcavadoras",
+   "desc": "Miniexcavadora compacta con motor Kubota para espacios reducidos, jardinería, instalaciones y obras menores. Su tren de rodaje extensible y la hoja topadora la hacen muy versátil.",
+   "datos": [
+    "Motor Kubota",
+    "19,3 HP",
+    "2000 kg"
+   ],
+   "specs": [
+    [
+     "Motor",
+     "Kubota D1105-E4B, 3 cilindros, 1,123 L"
+    ],
+    [
+     "Potencia máxima",
+     "19,3 HP (14,2 kW) a 2200 rpm"
+    ],
+    [
+     "Peso operativo",
+     "2000 kg"
+    ],
+    [
+     "Capacidad del cucharón",
+     "0,06 m³"
+    ],
+    [
+     "Profundidad máx. de excavación",
+     "2400 mm"
+    ],
+    [
+     "Alcance máx. de excavación",
+     "4040 mm"
+    ],
+    [
+     "Altura máx. de excavación",
+     "3700 mm"
+    ],
+    [
+     "Ancho total",
+     "990 – 1330 mm (extensible)"
+    ],
+    [
+     "Velocidad de desplazamiento",
+     "4,3 / 2,5 km/h"
+    ],
+    [
+     "Tanque de combustible",
+     "17 L"
+    ],
+    [
+     "Emisiones",
+     "EPA Tier 4 / Stage V"
+    ]
+   ],
+   "features": [
+    "Hoja topadora (dozer) incluida",
+    "Giro de pluma: 75° a la izquierda y 45° a la derecha",
+    "Línea para martillo hidráulico incluida",
+    "Orugas de goma (estándar)",
+    "Opcional: acople rápido y orugas de acero"
+   ],
+   "rent": false,
+   "warranty": true,
+   "note": null,
+   "card": "productos/miniexcavadora-zenvan-e518.webp",
+   "gallery": [
+    "galeria/miniexcavadora-zenvan-e518-1.webp",
+    "galeria/miniexcavadora-zenvan-e518-2.webp",
+    "galeria/miniexcavadora-zenvan-e518-3.webp"
+   ],
+   "pdf": "fichas/ficha-miniexcavadora-zenvan-e518.pdf",
+   "destacado": false,
+   "orden": 50
+  },
+  {
+   "id": "miniexcavadora-zenvan-e527",
+   "name": "Miniexcavadora E527",
+   "brand": "zenvan",
+   "cat": "miniexcavadoras",
+   "desc": "Miniexcavadora con cabina cerrada y motor Kubota para jornadas largas y trabajos de precisión.",
+   "datos": [
+    "Motor Kubota",
+    "14,2 kW",
+    "2700 kg"
+   ],
+   "specs": [
+    [
+     "Motor",
+     "Kubota"
+    ],
+    [
+     "Potencia",
+     "14,2 kW"
+    ],
+    [
+     "Peso operativo",
+     "2700 kg"
+    ],
+    [
+     "Profundidad máx. de excavación",
+     "2396 mm"
+    ],
+    [
+     "Capacidad del cucharón",
+     "0,06 m³"
+    ]
+   ],
+   "features": [
+    "Cabina cerrada",
+    "Hoja topadora (dozer)",
+    "Orugas de goma"
+   ],
+   "rent": false,
+   "warranty": true,
+   "note": null,
+   "card": "productos/miniexcavadora-zenvan-e527.webp",
+   "gallery": [
+    "galeria/miniexcavadora-zenvan-e527-1.webp",
+    "galeria/miniexcavadora-zenvan-e527-2.webp",
+    "galeria/miniexcavadora-zenvan-e527-3.webp",
+    "galeria/miniexcavadora-zenvan-e527-4.webp"
+   ],
+   "pdf": null,
+   "destacado": false,
+   "orden": 60
+  },
+  {
+   "id": "retroexcavadora-zenvan",
+   "name": "Retroexcavadora VBL100A",
+   "brand": "zenvan",
+   "cat": "retroexcavadoras",
+   "desc": "Retroexcavadora diseñada para ofrecer innovación, eficiencia y comodidad en cada trabajo: motor Baby Cummins, ejes italianos Carraro y brazo extensible para alcanzar mayores distancias con precisión. Disponible en venta y en renta.",
+   "datos": [
+    "Baby Cummins",
+    "Ejes Carraro",
+    "Brazo extensible"
+   ],
+   "specs": [
+    [
+     "Motor",
+     "Baby Cummins"
+    ],
+    [
+     "Ejes",
+     "Carraro (Italia)"
+    ],
+    [
+     "Brazo excavador",
+     "Extensible"
+    ],
+    [
+     "Línea hidráulica",
+     "Para martillo"
+    ]
+   ],
+   "features": [
+    "Motor Baby Cummins: rendimiento confiable en condiciones exigentes",
+    "Ejes italianos Carraro: estabilidad en terrenos difíciles",
+    "Brazo extensible para áreas de difícil acceso",
+    "Línea para martillo hidráulico (demolición y perforación)",
+    "Cabina amplia con buena visibilidad y asiento ergonómico ajustable",
+    "Enganche trasero remoto para conectar el brazo con rapidez",
+    "Puntos de engrase y de chequeo hidráulico de fácil acceso",
+    "Protectores en los cilindros estabilizadores",
+    "Llantas con loderas para reducir salpicaduras"
+   ],
+   "rent": true,
+   "warranty": false,
+   "note": null,
+   "card": "productos/retroexcavadora-zenvan.webp",
+   "gallery": [
+    "galeria/retroexcavadora-zenvan-1.webp",
+    "galeria/retroexcavadora-zenvan-2.webp",
+    "galeria/retroexcavadora-zenvan-3.webp",
+    "galeria/retroexcavadora-zenvan-4.webp"
+   ],
+   "pdf": "fichas/ficha-retroexcavadora-zenvan.pdf",
+   "destacado": true,
+   "orden": 70
+  },
+  {
+   "id": "cargador-frontal-zenvan-956c",
+   "name": "Cargador frontal 956C",
+   "brand": "zenvan",
+   "cat": "cargadores",
+   "desc": "Cargador frontal robusto para carga de materiales, movimiento de agregados y trabajo en patios, bancos de material y canteras.",
+   "datos": [
+    "Motor Cummins",
+    "133 kW",
+    "22 500 kg"
+   ],
+   "specs": [
+    [
+     "Motor",
+     "Cummins"
+    ],
+    [
+     "Potencia",
+     "133 kW"
+    ],
+    [
+     "Peso operativo",
+     "22 500 kg"
+    ],
+    [
+     "Altura de descarga",
+     "3150 mm"
+    ],
+    [
+     "Llantas",
+     "23.5-25"
+    ],
+    [
+     "Capacidad del cucharón",
+     "2,50 – 4,50 m³"
+    ]
+   ],
+   "features": [],
+   "rent": false,
+   "warranty": false,
+   "note": null,
+   "card": "productos/cargador-frontal-zenvan-956c.webp",
+   "gallery": [
+    "galeria/cargador-frontal-zenvan-956c-1.webp",
+    "galeria/cargador-frontal-zenvan-956c-2.webp",
+    "galeria/cargador-frontal-zenvan-956c-3.webp",
+    "galeria/cargador-frontal-zenvan-956c-4.webp",
+    "galeria/cargador-frontal-zenvan-956c-5.webp",
+    "galeria/cargador-frontal-zenvan-956c-6.webp",
+    "galeria/cargador-frontal-zenvan-956c-7.webp"
+   ],
+   "pdf": null,
+   "destacado": false,
+   "orden": 80
+  },
+  {
+   "id": "minicargador-zenvan-zc600",
+   "name": "Minicargador ZC600",
+   "brand": "zenvan",
+   "cat": "cargadores",
+   "desc": "Minicargador ágil y compacto para limpieza, carga y trabajos en espacios reducidos.",
+   "datos": [
+    "45 kW",
+    "850 kg de carga",
+    "Compacto"
+   ],
+   "specs": [
+    [
+     "Motor",
+     "Xinchai"
+    ],
+    [
+     "Potencia",
+     "45 kW"
+    ],
+    [
+     "Carga nominal",
+     "850 kg"
+    ],
+    [
+     "Bomba hidráulica",
+     "De origen italiano"
+    ],
+    [
+     "Motor hidráulico",
+     "Eaton"
+    ],
+    [
+     "Capacidad del cucharón",
+     "0,5 m³"
+    ]
+   ],
+   "features": [],
+   "rent": false,
+   "warranty": false,
+   "note": null,
+   "card": "productos/minicargador-zenvan-zc600.webp",
+   "gallery": [
+    "galeria/minicargador-zenvan-zc600-1.webp"
+   ],
+   "pdf": null,
+   "destacado": false,
+   "orden": 90
+  },
+  {
+   "id": "montacargas-todo-terreno-zenvan-435t",
+   "name": "Montacargas todo terreno 435T",
+   "brand": "zenvan",
+   "cat": "montacargas",
+   "desc": "Montacargas todo terreno para terrenos irregulares, obras, fincas y patios sin pavimentar.",
+   "datos": [
+    "3500 kg de carga",
+    "Todo terreno",
+    "Cabina A/C"
+   ],
+   "specs": [
+    [
+     "Carga nominal",
+     "3500 kg"
+    ],
+    [
+     "Peso total",
+     "4000 kg"
+    ],
+    [
+     "Mástil estándar",
+     "2 niveles · 3 m"
+    ],
+    [
+     "Pendiente máxima",
+     "40°"
+    ],
+    [
+     "Horquillas",
+     "1220 mm"
+    ],
+    [
+     "Cabina",
+     "Con aire acondicionado"
+    ],
+    [
+     "Motor",
+     "Yunnei YN27GBZ, 2,7 L, 4 cilindros, turbo"
+    ],
+    [
+     "Potencia",
+     "58 kW a 2400 rpm"
+    ],
+    [
+     "Emisiones",
+     "Tier 2"
+    ]
+   ],
+   "features": [],
+   "rent": false,
+   "warranty": false,
+   "note": null,
+   "card": "productos/montacargas-todo-terreno-zenvan-435t.webp",
+   "gallery": [
+    "galeria/montacargas-todo-terreno-zenvan-435t-1.webp"
+   ],
+   "pdf": null,
+   "destacado": false,
+   "orden": 100
+  },
+  {
+   "id": "montacargas-zenvan-estandar",
+   "name": "Montacargas estándar 535D",
+   "brand": "zenvan",
+   "cat": "montacargas",
+   "desc": "Montacargas para bodegas, patios de carga e industria.",
+   "datos": [
+    "Uso industrial",
+    "Bodegas",
+    "Patios de carga"
+   ],
+   "specs": [],
+   "features": [],
+   "rent": false,
+   "warranty": false,
+   "note": "Imagen referencial.",
+   "card": "productos/montacargas-zenvan-estandar.webp",
+   "gallery": [
+    "galeria/montacargas-zenvan-estandar-1.webp"
+   ],
+   "pdf": null,
+   "destacado": false,
+   "orden": 110
+  },
+  {
+   "id": "camion-volteo-6x4-zenvan",
+   "name": "Camión de volteo 6x4 14 m³",
+   "brand": "zenvan",
+   "cat": "camiones",
+   "desc": "Camión de volteo 6x4 con motor Cummins de 420 HP y caja de 12 o 14 m³ para transporte de tierra, agregados y material de construcción.",
+   "datos": [
+    "Cummins 420 HP",
+    "6x4",
+    "14 m³"
+   ],
+   "specs": [
+    [
+     "Modelo",
+     "SX3253M3M42J3840"
+    ],
+    [
+     "Motor",
+     "Cummins ISME 420 30, 6 cilindros, turbo"
+    ],
+    [
+     "Potencia",
+     "420 HP a 1900 rpm"
+    ],
+    [
+     "Torque",
+     "2010 Nm a 1200 – 1500 rpm"
+    ],
+    [
+     "Cilindrada",
+     "10,8 L"
+    ],
+    [
+     "Tracción",
+     "6x4"
+    ],
+    [
+     "Capacidad de carga",
+     "12 850 kg"
+    ],
+    [
+     "Peso bruto (chasis + carga)",
+     "25 000 kg"
+    ],
+    [
+     "Caja de volteo",
+     "12 o 14 m³, forma U"
+    ],
+    [
+     "Transmisión",
+     "FAST 12JSD200T-B, 12 adelante / 2 reversa"
+    ],
+    [
+     "Ejes",
+     "HDZ · delantero 9000 kg, trasero 2 × 16 000 kg"
+    ],
+    [
+     "Llantas",
+     "12.00R20"
+    ],
+    [
+     "Medidas aprox.",
+     "8400 × 2500 × 3400 mm"
+    ],
+    [
+     "Emisiones",
+     "Euro 3"
+    ]
+   ],
+   "features": [
+    "Frenos de aire de doble circuito con ABS",
+    "Freno de motor y retardador hidráulico",
+    "Cabina X3S con aire acondicionado automático",
+    "Pantalla LCD de 5\" con Bluetooth",
+    "Faros LED y ventanillas eléctricas",
+    "Volante multifuncional y cierre centralizado"
+   ],
+   "rent": false,
+   "warranty": false,
+   "note": null,
+   "card": "productos/camion-volteo-6x4-zenvan.webp",
+   "gallery": [
+    "galeria/camion-volteo-6x4-zenvan-1.webp",
+    "galeria/camion-volteo-6x4-zenvan-2.webp",
+    "galeria/camion-volteo-6x4-zenvan-3.webp",
+    "galeria/camion-volteo-6x4-zenvan-4.webp",
+    "galeria/camion-volteo-6x4-zenvan-5.webp",
+    "galeria/camion-volteo-6x4-zenvan-6.webp"
+   ],
+   "pdf": "fichas/ficha-camion-volteo-6x4-zenvan.pdf",
+   "destacado": true,
+   "orden": 120
+  },
+  {
+   "id": "motoniveladora-zenvan-618c",
+   "name": "Motoniveladora 618C",
+   "brand": "zenvan",
+   "cat": "motoniveladoras",
+   "desc": "Motoniveladora para nivelación de caminos, terracerías y plataformas con precisión.",
+   "datos": [
+    "Motor Cummins",
+    "132 kW",
+    "16 000 kg"
+   ],
+   "specs": [
+    [
+     "Motor",
+     "Cummins"
+    ],
+    [
+     "Potencia",
+     "132 kW"
+    ],
+    [
+     "Peso operativo",
+     "16 000 kg"
+    ],
+    [
+     "Longitud de la cuchilla",
+     "3965 mm"
+    ],
+    [
+     "Cabina",
+     "Con aire acondicionado"
+    ]
+   ],
+   "features": [],
+   "rent": false,
+   "warranty": false,
+   "note": null,
+   "card": "productos/motoniveladora-zenvan-618c.webp",
+   "gallery": [
+    "galeria/motoniveladora-zenvan-618c-1.webp"
+   ],
+   "pdf": null,
+   "destacado": false,
+   "orden": 130
+  },
+  {
+   "id": "rodillo-vibratorio-zenvan-10t",
+   "name": "Rodillo vibratorio 10 t",
+   "brand": "zenvan",
+   "cat": "rodillos",
+   "desc": "Rodillo vibratorio de un tambor de 10 toneladas para compactación de suelos, bases y sub-bases en obra civil e infraestructura vial.",
+   "datos": [
+    "Cummins 150 HP",
+    "10 000 kg",
+    "Tambor 2,1 m"
+   ],
+   "specs": [
+    [
+     "Motor",
+     "Cummins 6BT5.9-C150, 6 cilindros, turbo con intercooler"
+    ],
+    [
+     "Potencia",
+     "110 kW (150 HP) a 2300 rpm"
+    ],
+    [
+     "Masa operativa",
+     "10 000 kg"
+    ],
+    [
+     "Tambor",
+     "1400 mm de diámetro × 2100 mm de ancho"
+    ],
+    [
+     "Frecuencia de vibración",
+     "28 / 35 Hz"
+    ],
+    [
+     "Amplitud",
+     "1,7 / 0,8 mm"
+    ],
+    [
+     "Fuerza de excitación",
+     "260 / 160 kN"
+    ],
+    [
+     "Velocidad",
+     "10 / 12 km/h"
+    ],
+    [
+     "Pendiente superable",
+     "35 %"
+    ],
+    [
+     "Radio de giro",
+     "7000 mm"
+    ],
+    [
+     "Dimensiones",
+     "5650 × 2280 × 3000 mm"
+    ],
+    [
+     "Tanque de combustible",
+     "220 L"
+    ]
+   ],
+   "features": [],
+   "rent": false,
+   "warranty": false,
+   "note": null,
+   "card": "productos/rodillo-vibratorio-zenvan-10t.webp",
+   "gallery": [
+    "galeria/rodillo-vibratorio-zenvan-10t-1.webp",
+    "galeria/rodillo-vibratorio-zenvan-10t-2.webp",
+    "galeria/rodillo-vibratorio-zenvan-10t-3.webp",
+    "galeria/rodillo-vibratorio-zenvan-10t-4.webp"
+   ],
+   "pdf": "fichas/ficha-rodillo-vibratorio-zenvan-10t.pdf",
+   "destacado": false,
+   "orden": 140
+  },
+  {
+   "id": "generador-gript-3300w",
+   "name": "Generador GRIPT GDP3300",
+   "brand": "gript",
+   "cat": "generadores",
+   "desc": "Generador portátil gas + gasolina con arranque eléctrico, ideal para herramientas, respaldo eléctrico y trabajo en campo.",
+   "datos": [
+    "3300 W",
+    "Gas + gasolina",
+    "Arranque eléctrico"
+   ],
+   "specs": [
+    [
+     "Motor",
+     "S170F-2, 4 tiempos OHV, 210 cm³"
+    ],
+    [
+     "Potencia del motor",
+     "7 HP"
+    ],
+    [
+     "Potencia nominal",
+     "3000 W"
+    ],
+    [
+     "Potencia máxima",
+     "3300 W"
+    ],
+    [
+     "Voltaje",
+     "120 / 240 V · 60 Hz"
+    ],
+    [
+     "Salida de CC",
+     "12 V / 8,3 A"
+    ],
+    [
+     "Arranque",
+     "Eléctrico"
+    ],
+    [
+     "Tanque de combustible",
+     "15 L"
+    ],
+    [
+     "Funcionamiento continuo",
+     "10 h"
+    ],
+    [
+     "Combustible",
+     "Gas + gasolina"
+    ]
+   ],
+   "features": [],
+   "rent": false,
+   "warranty": false,
+   "note": null,
+   "card": "productos/generador-gript-3300w.webp",
+   "gallery": [
+    "galeria/generador-gript-3300w-1.webp"
+   ],
+   "pdf": null,
+   "destacado": false,
+   "orden": 150
+  },
+  {
+   "id": "generador-gript-5500w",
+   "name": "Generador GRIPT GDP5500",
+   "brand": "gript",
+   "cat": "generadores",
+   "desc": "Generador gas + gasolina con ruedas y arranque eléctrico para obra, eventos y respaldo en fincas.",
+   "datos": [
+    "5500 W",
+    "Gas + gasolina",
+    "Con ruedas"
+   ],
+   "specs": [
+    [
+     "Motor",
+     "S188F, 4 tiempos OHV, 390 cm³"
+    ],
+    [
+     "Potencia del motor",
+     "13 HP"
+    ],
+    [
+     "Potencia nominal",
+     "5000 W"
+    ],
+    [
+     "Potencia máxima",
+     "5500 W"
+    ],
+    [
+     "Voltaje",
+     "120 / 240 V · 60 Hz"
+    ],
+    [
+     "Salida de CC",
+     "12 V / 8,3 A"
+    ],
+    [
+     "Arranque",
+     "Eléctrico"
+    ],
+    [
+     "Tanque de combustible",
+     "25 L"
+    ],
+    [
+     "Funcionamiento continuo",
+     "10 h"
+    ],
+    [
+     "Combustible",
+     "Gas + gasolina"
+    ]
+   ],
+   "features": [],
+   "rent": false,
+   "warranty": false,
+   "note": null,
+   "card": "productos/generador-gript-5500w.webp",
+   "gallery": [
+    "galeria/generador-gript-5500w-1.webp"
+   ],
+   "pdf": null,
+   "destacado": true,
+   "orden": 160
+  },
+  {
+   "id": "generador-gript-8800w",
+   "name": "Generador GRIPT GDP8800",
+   "brand": "gript",
+   "cat": "generadores",
+   "desc": "La mayor potencia de la línea GRIPT para equipos exigentes y respaldo prolongado.",
+   "datos": [
+    "8800 W",
+    "Gas + gasolina",
+    "Con ruedas"
+   ],
+   "specs": [
+    [
+     "Motor",
+     "S192F, 4 tiempos OHV, 460 cm³"
+    ],
+    [
+     "Potencia del motor",
+     "18 HP"
+    ],
+    [
+     "Potencia nominal",
+     "8000 W"
+    ],
+    [
+     "Potencia máxima",
+     "8800 W"
+    ],
+    [
+     "Voltaje",
+     "120 / 240 V · 60 Hz"
+    ],
+    [
+     "Salida de CC",
+     "12 V / 8,3 A"
+    ],
+    [
+     "Arranque",
+     "Eléctrico"
+    ],
+    [
+     "Tanque de combustible",
+     "25 L"
+    ],
+    [
+     "Funcionamiento continuo",
+     "10 h"
+    ],
+    [
+     "Combustible",
+     "Gas + gasolina"
+    ]
+   ],
+   "features": [],
+   "rent": false,
+   "warranty": false,
+   "note": null,
+   "card": "productos/generador-gript-8800w.webp",
+   "gallery": [
+    "galeria/generador-gript-8800w-1.webp"
+   ],
+   "pdf": null,
+   "destacado": false,
+   "orden": 170
+  },
+  {
+   "id": "compresor-gript-24l",
+   "name": "Compresor GRIPT 24 L",
+   "brand": "gript",
+   "cat": "compresores",
+   "desc": "Compresor de aire compacto para taller, pintura, inflado y herramientas neumáticas.",
+   "datos": [
+    "1500 W",
+    "115 PSI",
+    "110 V"
+   ],
+   "specs": [
+    [
+     "Tanque",
+     "24 L"
+    ],
+    [
+     "Potencia",
+     "1500 W"
+    ],
+    [
+     "Presión máxima",
+     "115 PSI"
+    ],
+    [
+     "Voltaje",
+     "110 V"
+    ]
+   ],
+   "features": [],
+   "rent": false,
+   "warranty": false,
+   "note": null,
+   "card": "productos/compresor-gript-24l.webp",
+   "gallery": [
+    "galeria/compresor-gript-24l-1.webp"
+   ],
+   "pdf": null,
+   "destacado": false,
+   "orden": 180
+  },
+  {
+   "id": "compresor-gript-24l-bajo-ruido",
+   "name": "Compresor GRIPT 24 L silencioso",
+   "brand": "gript",
+   "cat": "compresores",
+   "desc": "Compresor de doble cabezal con menor mantenimiento, menor ruido y mayor comodidad de trabajo.",
+   "datos": [
+    "1500 W",
+    "115 PSI",
+    "Bajo ruido"
+   ],
+   "specs": [
+    [
+     "Tanque",
+     "24 L"
+    ],
+    [
+     "Potencia",
+     "1500 W"
+    ],
+    [
+     "Presión máxima",
+     "115 PSI"
+    ],
+    [
+     "Voltaje",
+     "110 V"
+    ]
+   ],
+   "features": [
+    "Menor mantenimiento",
+    "Menor ruido",
+    "Doble cabezal"
+   ],
+   "rent": false,
+   "warranty": false,
+   "note": "Imágenes referenciales; el color puede variar.",
+   "card": "productos/compresor-gript-24l-bajo-ruido.webp",
+   "gallery": [
+    "galeria/compresor-gript-24l-bajo-ruido-1.webp",
+    "galeria/compresor-gript-24l-bajo-ruido-2.webp",
+    "galeria/compresor-gript-24l-bajo-ruido-3.webp"
+   ],
+   "pdf": null,
+   "destacado": false,
+   "orden": 190
+  },
+  {
+   "id": "compresor-gript-50l",
+   "name": "Compresor GRIPT 50 L",
+   "brand": "gript",
+   "cat": "compresores",
+   "desc": "Compresor con tanque de mayor capacidad para trabajo continuo.",
+   "datos": [
+    "1500 W",
+    "115 PSI",
+    "50 L"
+   ],
+   "specs": [
+    [
+     "Tanque",
+     "50 L"
+    ],
+    [
+     "Potencia",
+     "1500 W"
+    ],
+    [
+     "Presión máxima",
+     "115 PSI"
+    ],
+    [
+     "Voltaje",
+     "110 V"
+    ]
+   ],
+   "features": [],
+   "rent": false,
+   "warranty": false,
+   "note": null,
+   "card": "productos/compresor-gript-50l.webp",
+   "gallery": [
+    "galeria/compresor-gript-50l-1.webp"
+   ],
+   "pdf": null,
+   "destacado": false,
+   "orden": 200
+  },
+  {
+   "id": "bomba-agua-gript-wg202",
+   "name": "Bomba de agua GRIPT WG202",
+   "brand": "gript",
+   "cat": "bombas",
+   "desc": "Motobomba a gasolina de 2 pulgadas para riego, drenaje, achique y construcción.",
+   "datos": [
+    "2 pulgadas",
+    "128 GPM",
+    "Gasolina"
+   ],
+   "specs": [
+    [
+     "Conexión",
+     "2\""
+    ],
+    [
+     "Caudal",
+     "128 GPM"
+    ],
+    [
+     "Motor",
+     "A gasolina"
+    ]
+   ],
+   "features": [],
+   "rent": false,
+   "warranty": false,
+   "note": null,
+   "card": "productos/bomba-agua-gript-wg202.webp",
+   "gallery": [
+    "galeria/bomba-agua-gript-wg202-1.webp",
+    "galeria/bomba-agua-gript-wg202-2.webp",
+    "galeria/bomba-agua-gript-wg202-3.webp",
+    "galeria/bomba-agua-gript-wg202-4.webp",
+    "galeria/bomba-agua-gript-wg202-5.webp"
+   ],
+   "pdf": null,
+   "destacado": false,
+   "orden": 210
+  },
+  {
+   "id": "bomba-agua-gript-wg203",
+   "name": "Bomba de agua GRIPT WG203",
+   "brand": "gript",
+   "cat": "bombas",
+   "desc": "Motobomba a gasolina de 3 pulgadas para mayor caudal en riego y achique.",
+   "datos": [
+    "3 pulgadas",
+    "264 GPM",
+    "Gasolina"
+   ],
+   "specs": [
+    [
+     "Conexión",
+     "3\""
+    ],
+    [
+     "Caudal",
+     "264 GPM"
+    ],
+    [
+     "Motor",
+     "A gasolina"
+    ]
+   ],
+   "features": [],
+   "rent": false,
+   "warranty": false,
+   "note": null,
+   "card": "productos/bomba-agua-gript-wg203.webp",
+   "gallery": [
+    "galeria/bomba-agua-gript-wg203-1.webp"
+   ],
+   "pdf": null,
+   "destacado": false,
+   "orden": 220
+  },
+  {
+   "id": "apisonadora-gript-gth80",
+   "name": "Apisonadora GRIPT GTH80",
+   "brand": "gript",
+   "cat": "apisonadoras",
+   "desc": "Apisonadora de impacto (bailarina) para compactación de suelos en zanjas, cimentaciones y reparaciones.",
+   "datos": [
+    "Compactación",
+    "Zanjas",
+    "Cimentaciones"
+   ],
+   "specs": [
+    [
+     "Tipo",
+     "Apisonadora de impacto (bailarina)"
+    ]
+   ],
+   "features": [],
+   "rent": false,
+   "warranty": false,
+   "note": null,
+   "card": "productos/apisonadora-gript-gth80.webp",
+   "gallery": [
+    "galeria/apisonadora-gript-gth80-1.webp"
+   ],
+   "pdf": null,
+   "destacado": false,
+   "orden": 230
+  },
+  {
+   "id": "apisonadora-gript-gtl80",
+   "name": "Apisonadora GRIPT GTL80",
+   "brand": "gript",
+   "cat": "apisonadoras",
+   "desc": "Apisonadora de impacto robusta para compactación en obra civil.",
+   "datos": [
+    "Compactación",
+    "Obra civil",
+    "Zanjas"
+   ],
+   "specs": [
+    [
+     "Tipo",
+     "Apisonadora de impacto (bailarina)"
+    ]
+   ],
+   "features": [],
+   "rent": false,
+   "warranty": false,
+   "note": null,
+   "card": "productos/apisonadora-gript-gtl80.webp",
+   "gallery": [
+    "galeria/apisonadora-gript-gtl80-1.webp"
+   ],
+   "pdf": null,
+   "destacado": false,
+   "orden": 240
+  }
+ ],
+ "preguntas": [
+  {
+   "q": "¿Qué maquinaria venden y rentan en Guatemala?",
+   "a": "Maquinaria pesada ZENVAN —excavadoras como la ZE230C LC-9, miniexcavadoras, retroexcavadoras, cargadores frontales, minicargadores, montacargas, camiones de volteo, motoniveladoras y rodillos vibratorios— y equipos livianos GRIPT: generadores, compresores, bombas de agua y apisonadoras."
+  },
+  {
+   "q": "¿Venden o rentan la maquinaria?",
+   "a": "Ambas. Vendemos equipos nuevos y también los rentamos según disponibilidad. En renta las condiciones varían según el equipo y el plazo; un asesor se comunica contigo para coordinarla."
+  },
+  {
+   "q": "¿Incluyen transporte del equipo?",
+   "a": "Por ahora no contamos con servicio de transporte. Coordinamos contigo la entrega del equipo en nuestra sede."
+  },
+  {
+   "q": "¿Los precios son negociables?",
+   "a": "Manejamos precios competitivos y negociables. Platicamos contigo para llegar a un acuerdo según tu proyecto, y en algunos casos puede haber promociones."
+  },
+  {
+   "q": "¿Tienen equipos con disponibilidad inmediata?",
+   "a": "Sí, tenemos disponibilidad inmediata en varios equipos. Escríbenos para confirmar el modelo que necesitas."
+  },
+  {
+   "q": "¿Dónde están y qué zonas atienden?",
+   "a": "Estamos en el Km 15.5 Vía Sur, Carretera al Atlántico, Aldea El Chato, Zona 18, Ciudad de Guatemala, y atendemos todo el país y la región centroamericana."
+  },
+  {
+   "q": "¿La maquinaria tiene garantía?",
+   "a": "Sí. Nuestros equipos cuentan con garantía y respaldo técnico, con asesoría personalizada en cada proyecto."
+  },
+  {
+   "q": "¿Cómo solicito una cotización?",
+   "a": "Escríbenos por WhatsApp o desde nuestra página de contacto. Te asesoramos para elegir el equipo adecuado para tu obra y te enviamos la cotización."
+  }
+ ],
+ "pilas": {
+  "inicio": [
+   {
+    "file": "pilas/inicio/maquinaria-zenvan-01-mini-excavadora-zenvan-ze60da-1080.webp",
+    "caption": "Mini excavadora ZENVAN ZE60DA",
+    "alt": "Mini excavadora ZENVAN ZE60DA trabajando en una construcción al atardecer"
+   },
+   {
+    "file": "pilas/inicio/maquinaria-zenvan-02-retroexcavadora-zenvan-vbl100a-1080.webp",
+    "caption": "Retroexcavadora ZENVAN VBL100A",
+    "alt": "Retroexcavadora ZENVAN VBL100A con tracción 4WD levantando tierra en obra"
+   },
+   {
+    "file": "pilas/inicio/maquinaria-zenvan-03-camion-de-volteo-zenvan-1080.webp",
+    "caption": "Camión de volteo ZENVAN",
+    "alt": "Camión de volteo ZENVAN T-Rex 6x4, hecho para mover más"
+   },
+   {
+    "file": "pilas/inicio/maquinaria-zenvan-04-mini-excavadora-zenvan-e518-1080.webp",
+    "caption": "Mini excavadora ZENVAN E518",
+    "alt": "Mini excavadora ZENVAN E518 excavando: 2.4 m de profundidad, 2 toneladas y motor Kubota"
+   },
+   {
+    "file": "pilas/inicio/maquinaria-zenvan-05-entrega-a-clientes-satisfechos-1080.webp",
+    "caption": "Entrega a clientes satisfechos",
+    "alt": "Entrega de camiones de volteo ZENVAN a un cliente satisfecho en Guatemala"
+   },
+   {
+    "file": "pilas/inicio/maquinaria-zenvan-06-mini-excavadora-zenvan-e27-1080.webp",
+    "caption": "Mini excavadora ZENVAN E27",
+    "alt": "Mini excavadora ZENVAN E27 lista para trabajar en una obra residencial"
+   },
+   {
+    "file": "pilas/inicio/maquinaria-zenvan-07-bomba-de-agua-gript-wg203-1080.webp",
+    "caption": "Bomba de agua GRIPT WG203",
+    "alt": "Bomba de agua GRIPT WG203 a gasolina de 3 pulgadas y 263 GPM regando un cultivo"
+   }
+  ],
+  "nosotros": [
+   {
+    "file": "pilas/nosotros/maquinaria-en-obra-01-flota-zenvan-construyendo-carretera-1080.webp",
+    "caption": "Flota ZENVAN construyendo carretera",
+    "alt": "Rodillo, excavadora, cargador, tractor y camión de volteo ZENVAN construyendo una carretera"
+   },
+   {
+    "file": "pilas/nosotros/maquinaria-en-obra-02-excavadora-zenvan-en-excavacion-1080.webp",
+    "caption": "Excavadora ZENVAN en excavación",
+    "alt": "Excavadora ZENVAN cargando tierra con el cucharón al atardecer"
+   },
+   {
+    "file": "pilas/nosotros/maquinaria-en-obra-03-entrega-frente-a-nuestra-sede-960.webp",
+    "caption": "Entrega frente a nuestra sede",
+    "alt": "Excavadora ZENVAN ZE230C LC-9 sobre camión plataforma frente a la sede de ZENVAN de noche"
+   },
+   {
+    "file": "pilas/nosotros/maquinaria-en-obra-04-tractor-de-orugas-zenvan-1080.webp",
+    "caption": "Tractor de orugas ZENVAN",
+    "alt": "Tractor de orugas ZENVAN empujando tierra en una obra vial"
+   },
+   {
+    "file": "pilas/nosotros/maquinaria-en-obra-05-excavadora-zenvan-ze230c-lc-9-960.webp",
+    "caption": "Excavadora ZENVAN ZE230C LC-9",
+    "alt": "Excavadoras ZENVAN ZE230C LC-9 en el patio de ZENVAN Centroamérica"
+   },
+   {
+    "file": "pilas/nosotros/maquinaria-en-obra-06-volquete-zenvan-descargando-1080.webp",
+    "caption": "Volquete ZENVAN descargando",
+    "alt": "Volquete ZENVAN de 12 velocidades descargando material en obra"
+   },
+   {
+    "file": "pilas/nosotros/maquinaria-en-obra-07-motoniveladora-zenvan-622c-1080.webp",
+    "caption": "Motoniveladora ZENVAN 622C",
+    "alt": "Motoniveladora ZENVAN 622C nivelando un camino de terracería"
+   },
+   {
+    "file": "pilas/nosotros/maquinaria-en-obra-08-maquinaria-pesada-en-obra-533.webp",
+    "caption": "Maquinaria pesada en obra",
+    "alt": "Obra con excavadoras, camión de volteo y cargador frontal ZENVAN trabajando"
+   }
+  ]
+ }
+}
